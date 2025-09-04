@@ -1,0 +1,137 @@
+*{
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    
+
+}
+
+body{
+    height: 100vh;
+    width: 100wh;
+    background-color: rgb(231, 225, 225);
+    display: flex;   
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 15px;
+    
+}
+
+li{
+    list-style: none;
+    cursor: pointer;
+}
+
+a{
+    text-decoration: none;
+}
+button{
+    background-color:rgb(98, 115, 114);
+    padding: 4px 10px;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    border-radius:5px ;
+    font-weight: 600;
+    width: fit-content;
+}
+button:hover{
+    background-color: #ffffff;
+    color: #000000;
+    border: 2px solid #000000;
+}
+nav{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-around;
+}
+.logo{
+    font-weight: 800;
+    font-size: 30px;
+    color: rgb(151, 128, 172);
+}
+nav ul{
+    display:flex;
+    align-items: center;
+    gap: 30px;
+    font-weight: 500;
+}
+nav ul li.hover{
+    text-decoration: underline;
+    font-weight: 900;
+}
+.search-field{
+    display: flex;
+    gap: 35px;
+}
+input{
+    padding: 4px 10px ;
+}
+.main-section{
+    display: flex;
+    align-items: center;
+}
+
+.main-left-section{
+    font-size: 30px;
+    margin-bottom: 25px;
+    font-weight: 700px;
+}
+.main-left-section h1 span{
+    color: rgb(12, 176, 138);
+    font-weight: 900;
+    font-size: 2.5rem;
+}
+.main-left-section p{
+    font-weight: 500;
+}
+.main-left-section p span{
+    font-weight: 700;
+    font-size: 30px;
+    color:rgb(12, 176, 138);
+}
+.main-right-section{
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    align-items: center;
+    justify-content: center;
+    /* gap: 30px; */
+}
+.main-right-section-btns{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+.main-right-section img{
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+}
+.social-media{
+    display: flex;
+    justify-content: end;
+    margin-right: 200px;
+    gap: 20px;
+}
+#github:hover{
+    transform:scale(1.2);   
+}
+#insta:hover{
+    transform:scale(1.2);   
+}
+#linkedin:hover{
+    transform:scale(1.2);   
+}
+.copyright{
+    margin-left:300px;
+}
+.abc{
+    display:flex;
+    justify-content: space-between;
+}
